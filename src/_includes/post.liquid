@@ -1,0 +1,9 @@
+---
+layout: base.liquid
+---
+<article>
+  <h1>{{ title | escape }}</h1>
+  <p>{{ page.date | date: "%d %B %Y" }}{% if author %} · {{ author | escape }}{% endif %}</p>
+  {% if cover %}<img src="{{ cover | escape }}" alt="">{% endif %}
+  {{ content }}
+</article>
