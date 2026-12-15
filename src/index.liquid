@@ -1,0 +1,13 @@
+---
+layout: base.liquid
+---
+<h1>Latest stories</h1>
+<div class="posts">
+  {% for post in collections.posts reversed %}
+  <article>
+    {% if post.data.cover %}<img src="{{ post.data.cover | escape }}" alt="">{% endif %}
+    <h2><a href="{{ post.url }}">{{ post.data.title | escape }}</a></h2>
+    <p>{{ post.data.description | escape }}</p>
+  </article>
+  {% endfor %}
+</div>
